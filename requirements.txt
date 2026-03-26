@@ -1,0 +1,8 @@
+python-telegram-bot>=21.0,<22.0
+scikit-learn
+joblib
+nltk
+pandas
+requests
+httpx>=0.27,<0.28
+
